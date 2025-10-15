@@ -1,3 +1,4 @@
+#model_diff.py
 """
 Deep difference analyzer for TRIZ function models (trimmed to user's spec).
 
